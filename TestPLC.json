@@ -1,0 +1,24 @@
+{
+    "image_width": 2590,
+    "image_height": 1942,
+    "groups": [
+        {
+            "cords": [
+                54122,
+                72600,
+                0
+            ],
+            "rois": [
+                {
+                    "model": "MODELS\\EMI.pt",
+                    "class": "EMI_NG",
+                    "type": "classification",
+                    "x_pct": 0.068,
+                    "y_pct": 0.074,
+                    "w_pct": 0.122,
+                    "h_pct": 0.122
+                }
+            ]
+        }
+    ]
+}

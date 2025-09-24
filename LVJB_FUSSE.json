@@ -1,0 +1,159 @@
+{
+    "image_width": 2590,
+    "image_height": 1942,
+    "rois": [
+        {
+            "model": "MODELS\\LVJB_FUSE.pt",
+            "class": "30A",
+            "type": "classification",
+            "x_pct": 0.13706563706563707,
+            "y_pct": 0.06333676622039135,
+            "w_pct": 0.022393822393822392,
+            "h_pct": 0.0411946446961895
+        },
+        {
+            "model": "MODELS\\LVJB_FUSE.pt",
+            "class": "30A",
+            "type": "classification",
+            "x_pct": 0.18532818532818532,
+            "y_pct": 0.194129763130793,
+            "w_pct": 0.03088803088803089,
+            "h_pct": 0.03604531410916581
+        },
+        {
+            "model": "MODELS\\LVJB_FUSE.pt",
+            "class": "30A",
+            "type": "classification",
+            "x_pct": 0.08416988416988418,
+            "y_pct": 0.06282183316168898,
+            "w_pct": 0.023938223938223938,
+            "h_pct": 0.03759011328527292
+        },
+        {
+            "model": "MODELS\\LVJB_FUSE.pt",
+            "class": "10A",
+            "type": "classification",
+            "x_pct": 0.08146718146718147,
+            "y_pct": 0.18486096807415037,
+            "w_pct": 0.025482625482625483,
+            "h_pct": 0.018537590113285273
+        },
+        {
+            "model": "MODELS\\LVJB_FUSE.pt",
+            "class": "10A",
+            "type": "classification",
+            "x_pct": 0.0833976833976834,
+            "y_pct": 0.20185375901132852,
+            "w_pct": 0.011196911196911196,
+            "h_pct": 0.029351184346035016
+        },
+        {
+            "model": "MODELS\\LVJB_FUSE.pt",
+            "class": "10A",
+            "type": "classification",
+            "x_pct": 0.09575289575289575,
+            "y_pct": 0.19876416065911431,
+            "w_pct": 0.009652509652509652,
+            "h_pct": 0.03192584963954686
+        },
+        {
+            "model": "MODELS\\LVJB_FUSE.pt",
+            "class": "10A",
+            "type": "classification",
+            "x_pct": 0.14247104247104247,
+            "y_pct": 0.17713697219361482,
+            "w_pct": 0.012355212355212355,
+            "h_pct": 0.029351184346035016
+        },
+        {
+            "model": "MODELS\\LVJB_FUSE.pt",
+            "class": "10A",
+            "type": "classification",
+            "x_pct": 0.1532818532818533,
+            "y_pct": 0.1791967044284243,
+            "w_pct": 0.011583011583011582,
+            "h_pct": 0.02420185375901133
+        },
+        {
+            "model": "MODELS\\LVJB_FUSE.pt",
+            "class": "10A",
+            "type": "classification",
+            "x_pct": 0.15444015444015444,
+            "y_pct": 0.20339855818743563,
+            "w_pct": 0.011969111969111969,
+            "h_pct": 0.025746652935118436
+        },
+        {
+            "model": "MODELS\\LVJB_FUSE.pt",
+            "class": "20A",
+            "type": "classification",
+            "x_pct": 0.14324324324324325,
+            "y_pct": 0.20288362512873326,
+            "w_pct": 0.011583011583011582,
+            "h_pct": 0.025746652935118436
+        },
+        {
+            "model": "MODELS\\LVJB_FUSE.pt",
+            "class": "20A",
+            "type": "classification",
+            "x_pct": 0.18571428571428572,
+            "y_pct": 0.11122554067971163,
+            "w_pct": 0.023166023166023165,
+            "h_pct": 0.02368692070030896
+        },
+        {
+            "model": "MODELS\\LVJB_FUSE.pt",
+            "class": "20A",
+            "type": "classification",
+            "x_pct": 0.06872586872586872,
+            "y_pct": 0.082389289392379,
+            "w_pct": 0.019691119691119693,
+            "h_pct": 0.018537590113285273
+        },
+        {
+            "model": "MODELS\\LVJB_FUSE.pt",
+            "class": "25A",
+            "type": "classification",
+            "x_pct": 0.08262548262548262,
+            "y_pct": 0.12976313079299692,
+            "w_pct": 0.025482625482625483,
+            "h_pct": 0.03964984552008239
+        },
+        {
+            "model": "MODELS\\LVJB_FUSE.pt",
+            "class": "25A",
+            "type": "classification",
+            "x_pct": 0.07915057915057915,
+            "y_pct": 0.09886714727085479,
+            "w_pct": 0.021621621621621623,
+            "h_pct": 0.03347064881565397
+        },
+        {
+            "model": "MODELS\\LVJB_FUSE.pt",
+            "class": "5A",
+            "type": "classification",
+            "x_pct": 0.13590733590733592,
+            "y_pct": 0.12461380020597322,
+            "w_pct": 0.023166023166023165,
+            "h_pct": 0.02059732234809475
+        },
+        {
+            "model": "MODELS\\LVJB_FUSE.pt",
+            "class": "5A",
+            "type": "classification",
+            "x_pct": 0.06640926640926641,
+            "y_pct": 0.0674562306900103,
+            "w_pct": 0.020077220077220077,
+            "h_pct": 0.017507723995880537
+        },
+        {
+            "model": "MODELS\\LVJB_FUSE.pt",
+            "class": "40A",
+            "type": "classification",
+            "x_pct": 0.1640926640926641,
+            "y_pct": 0.17404737384140062,
+            "w_pct": 0.022007722007722007,
+            "h_pct": 0.03913491246138002
+        }
+    ]
+}
